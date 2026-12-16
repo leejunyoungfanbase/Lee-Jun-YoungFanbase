@@ -739,6 +739,18 @@ languageMaps.id["Voting has ended."]="Voting telah berakhir.";
 languageMaps.vi["Voting has ended."]="Bình chọn đã kết thúc.";
 languageMaps.zh["Voting has ended."]="投票已结束。";
 languageMaps.th["Voting has ended."]="การโหวตสิ้นสุดแล้ว";
+languageMaps.ko["Best Actor of TV Drama"]="TV 드라마 부문 최우수 남자 배우";
+languageMaps.ja["Best Actor of TV Drama"]="TVドラマ部門 最優秀男優";
+languageMaps.id["Best Actor of TV Drama"]="Aktor Terbaik Drama TV";
+languageMaps.vi["Best Actor of TV Drama"]="Nam diễn viên xuất sắc nhất phim truyền hình";
+languageMaps.zh["Best Actor of TV Drama"]="电视剧最佳男演员";
+languageMaps.th["Best Actor of TV Drama"]="นักแสดงชายยอดเยี่ยมสาขาละครโทรทัศน์";
+languageMaps.ko["FUNdex Grand Prize of Player"]="FUNdex 대상 (Player)";
+languageMaps.ja["FUNdex Grand Prize of Player"]="FUNdex グランプリ（Player）";
+languageMaps.id["FUNdex Grand Prize of Player"]="Grand Prize FUNdex untuk Player";
+languageMaps.vi["FUNdex Grand Prize of Player"]="Giải thưởng lớn FUNdex (Player)";
+languageMaps.zh["FUNdex Grand Prize of Player"]="FUNdex Player 大奖";
+languageMaps.th["FUNdex Grand Prize of Player"]="รางวัลใหญ่ FUNdex สาขา Player";
 
 const dlg=$('dlg');
 function rail(id,arr,tag){$(id).innerHTML='';arr.forEach(a=>{const[b,y,r,p,s,w,u]=a,c=document.createElement('button');c.className='card';c.dataset.s=(b+' '+y+' '+r+' '+w+' '+s).toLowerCase();c.dataset.y=y;c.dataset.r=r;c.dataset.t=tag;
@@ -756,7 +768,7 @@ const VU='https://plex-on.com/2026apan';
 const _n=Date.now(),_a=new Date('2026-11-19T10:00:00+09:00'),_b=new Date('2026-12-15T23:59:59+09:00'),_on=_n>=_a&&_n<=_b;
 const VST=_on?'Final round is open now — closes Dec 15, 2026 23:59 KST':_n<_a?'Final round has not started yet':'Voting has ended',VTAG=_on?'Live':_n<_a?'Soon':'Closed';
 const nom=n=>[n,'Final round','Nominee',null,'★','Lee Jun-young’s nominations (final round)',[],[[VR,VU]]];
-const AW=[["2018","26th Korea Cultural Entertainment Awards","Best New Actor","Goodbye to Goodbye"],["2018","MBC Drama Awards","Best New Actor","Goodbye to Goodbye"],["2021","Korea Musical Awards","Best New Actor","Swag Age: Shout Out, Chosun!"],["2021","Asia Artist Awards (AAA)","Best Choice Award (Actor / TV & Film)","Acting / TV & Film"],["2022","Asia Artist Awards (AAA)","Best Actor","May I Help You?"],["2023","Asia Artist Awards (AAA)","Best Acting Performance Award","Brave Citizen, Mask Girl"],["2025","Brand of the Year Awards","Male Actor of the Year (Rising Star)","When Life Gives You Tangerines, Weak Hero Class 2"],["2025","The FUNdex Awards","Best Supporting Male Performer on OTT","Weak Hero Class 2"],["2025","10th Asia Artist Awards (AAA)","Best Actor (Male)","Best Actor – Male"],["2025","KBS Drama Awards","Excellence Award, Actor in a Miniseries","Pump Up the Healthy Love"],["2025","KBS Drama Awards","Popularity Award","Pump Up the Healthy Love"],["2025","KBS Drama Awards","Best Couple Award (with Jung Eun-ji)","Pump Up the Healthy Love"]];
+const AW=[["2018","26th Korea Cultural Entertainment Awards","Best New Actor","Goodbye to Goodbye"],["2018","MBC Drama Awards","Best New Actor","Goodbye to Goodbye"],["2021","Korea Musical Awards","Best New Actor","Swag Age: Shout Out, Chosun!"],["2021","Asia Artist Awards (AAA)","Best Choice Award (Actor / TV & Film)","Acting / TV & Film"],["2022","Asia Artist Awards (AAA)","Best Actor","May I Help You?"],["2023","Asia Artist Awards (AAA)","Best Acting Performance Award","Brave Citizen, Mask Girl"],["2025","Brand of the Year Awards","Male Actor of the Year (Rising Star)","When Life Gives You Tangerines, Weak Hero Class 2"],["2025","The FUNdex Awards","Best Supporting Male Performer on OTT","Weak Hero Class 2"],["2025","10th Asia Artist Awards (AAA)","Best Actor (Male)","Best Actor – Male"],["2025","KBS Drama Awards","Excellence Award, Actor in a Miniseries","Pump Up the Healthy Love"],["2025","KBS Drama Awards","Popularity Award","Pump Up the Healthy Love"],["2025","KBS Drama Awards","Best Couple Award (with Jung Eun-ji)","Pump Up the Healthy Love"],["2026","The FUNdex Awards","Best Actor of TV Drama","Four Hands, Two Sonatas"],["2026","The FUNdex Awards","FUNdex Grand Prize of Player","Four Hands, Two Sonatas"]];
 // item: [title, subtitle, tag, image, glyph, description, [[label,value]], [[button,url]]]
 const SECS={
 music:[['solo','Lee Jun-young / JUN — Solo Music',[
